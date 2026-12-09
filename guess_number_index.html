@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بازی حدس عدد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>🎮 بازی حدس عدد</h1>
+
+        <p class="description">
+            یک عدد بین ۱ تا ۱۰ حدس بزن!
+        </p>
+
+        <input
+            type="number"
+            id="guessInput"
+            placeholder="عدد موردنظر را وارد کن"
+            min="1"
+            max="10"
+        >
+
+        <button id="checkBtn">بررسی حدس</button>
+
+        <p id="result">منتظر حدس تو هستیم!</p>
+
+        <div class="info">
+            <p>تعداد حدس‌ها: <span id="attempts">۰</span></p>
+        </div>
+
+        <button id="restartBtn">شروع مجدد 🔄</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
